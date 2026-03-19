@@ -1,0 +1,110 @@
+
+{
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+.wrapper{
+    height: 100vh;
+    width: 80vw;
+}
+.container-left{
+    display: inline-block;
+    width: 50%;
+    margin-left: 50px;
+    margin-top: 200px;
+}
+.container-right{
+    display: inline-block;
+    background-color: rgba(93,93,125,0.16);
+    height: 10vh;
+    width: 28vw;
+    position: absolute;
+}
+img{
+    position: relative;
+    top: 25%;
+    right: 30px;
+}
+h1{
+    font-size: 48px;
+    line-height: 200px;
+}
+p{
+    font-size: 18px;
+    line-height: 28px;
+    opacity: 0.6;
+}
+button{
+    width: 200px;
+    height: 40px;
+    background: #9999ea;
+    box-shadow: 0px,10px,24px;
+    border: none;
+    border-radius: 30px;
+    font-size: 24px;
+    line-height: 36px;
+    text-align: center;
+    color: #ffffff;
+    cursor: pointer;
+}
+button:houver{
+    opacity: .8;
+} 
+button:active{
+    opacity: .5;
+}
+a{
+    font-size: 28px;
+    line-height: 100px;
+    color: #5d5d7d;
+    margin-right: 10px;
+}
+a:nth-child(2){
+    opacity: 0.4;
+}
+a:houver{
+    opacity: 0.4;
+}
+a:header{
+    margin: 24px 00px 57px;
+}
+@media screen and (max-width:900px){
+.container-left{
+    width: 100%;
+    height: 50px;
+    padding: 0;
+    margin: 0;
+}
+.container-right{
+    display: block;
+    height: auto;
+    width: 100%;
+    position: static;
+}
+img{
+    position: static;
+    width: 90px;
+    display: none;
+}
+h1{
+    font-size: 36px;
+    font-size: 36px;
+    line-height: 52px;
+    width: auto;
+    margin: 58px 50px 0 50px;
+    text-align: center;
+}
+p{
+    margin: 15px 40px;
+    width: auto;
+    margin: 58px 50px 0 50px;
+    text-align: center;
+    font-size: 14px;
+    line-height: 24px;
+}
+button{
+    margin: auto; 
+}
+}
